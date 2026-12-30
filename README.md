@@ -61,3 +61,7 @@ fn to_dds(ktx: &[u8]) -> Result<Vec<u8>, Box<dyn std::error::Error>> {
 ```
 
 [Agent skill](skills/astc2dds/SKILL.md)
+
+## License
+
+The library and command-line tool are licensed under the [GNU General Public License v3.0](LICENSE) or later.

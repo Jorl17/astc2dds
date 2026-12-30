@@ -1,0 +1,4 @@
+interface:
+  display_name: "astc2dds"
+  short_description: "Convert Android texture packs for PCSX2"
+  default_prompt: "Use $astc2dds to convert my ARMSX2 texture pack to DDS for PCSX2."
